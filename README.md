@@ -1,11 +1,23 @@
-# MH Automation — Sol
+# MH Automation website
 
 A production landing page for MH Automation, an independent automation
 consultancy serving growing finance teams and smaller businesses.
 
-The site uses a lighter editorial design system, electric turquoise brand
-accents, responsive layouts, accessible motion preferences, and a custom
-animated automation-engine visual.
+The site uses the Combined identity from `brand/mh-automation-design-system/`:
+the double-rule wordmark, Syne and Archivo, and a worked reconciliation as the
+main picture. Nothing moves by itself.
+
+## Brand files
+
+`src/brand/` and the icons in `public/` are copies from the design system, so
+Vercel can build the site on its own. Do not edit them here. Change the design
+system, then run:
+
+```bash
+npm run sync:brand
+```
+
+Layout that belongs only to this site is in `src/index.css`.
 
 ## Current positioning
 
@@ -48,8 +60,7 @@ clipping defect, and the distinctive appearance has been intentionally kept.
   container boundary.
 - If a genuine clipping issue is suspected, test `g`, `j`, `p`, `q`, and `y`
   and inspect parent overflow before changing the type system.
-- Preserve the explanatory comment beside the display-heading rules in
-  `src/index.css` so the same issue is not misdiagnosed again.
+- Preserve the explanatory comment at the top of `src/index.css` so the same issue is not misdiagnosed again.
 
 ## Planned enquiry workflow
 
