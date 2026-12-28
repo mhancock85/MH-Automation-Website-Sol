@@ -9,6 +9,7 @@ const brand = join(site, "../../brand");
 const files = {
   "mh-automation-design-system/tokens.css": "src/brand/tokens.css",
   "mh-automation-design-system/components/bundle.css": "src/brand/components.css",
+  "mh-automation-design-system/assets/Artwork/listing-hero.svg": "src/brand/listing-hero.svg",
   "mh-automation-design-system/fonts/Syne-Variable.woff2": "src/brand/fonts/Syne-Variable.woff2",
   "mh-automation-design-system/fonts/Archivo-Variable.woff2": "src/brand/fonts/Archivo-Variable.woff2",
   "mh-automation-design-system/FONT-LICENCES.txt": "src/brand/fonts/FONT-LICENCES.txt",

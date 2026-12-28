@@ -5,6 +5,8 @@
 /* Site-only layout.
    Syne's lowercase g looks cropped at the bottom. That is the design of the font, not a clipping fault. */
 main:focus { outline: none; }
+/* The opening fills the screen, so the next section starts below the fold. 72px and 102px are the menu heights. */
+.hero--art { --hero-min: calc(100svh - 72px); }
 .checks { max-width: 900px; }
 .on-ink .section-heading { margin-bottom: 32px; }
 
@@ -25,6 +27,7 @@ html:has(dialog[open]) { overflow: hidden; }
 .enquiry-form .button { justify-self: start; }
 
 @media (max-width: 800px) {
+  .hero--art { --hero-min: calc(100svh - 102px); }
   .about { grid-template-columns: minmax(0, 1fr); }
   .contact__email { display: table; margin: 24px 0 0; }
   .contact .button, .enquiry-form .button { width: 100%; }

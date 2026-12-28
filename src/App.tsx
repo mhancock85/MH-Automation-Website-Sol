@@ -1,4 +1,5 @@
 import { useRef } from "react";
+import heroArt from "./brand/listing-hero.svg?no-inline";
 
 const EMAIL = "mark@mhautomation.co.uk";
 
@@ -136,7 +137,7 @@ function App() {
       </header>
 
       <main id="main" tabIndex={-1}>
-        <section className="hero">
+        <section className="hero hero--art">
           <h1>Close the month without the copy and paste.</h1>
           <p className="hero__lead">
             Reporting, reconciliations and data processing, automated with checks you can see. The system does the
@@ -151,6 +152,7 @@ function App() {
           <p className="hero__byline">
             You will speak to Mark Hancock, a chartered management accountant (ACMA, CGMA).
           </p>
+          <img className="hero__art" src={heroArt} alt="" />
         </section>
 
         <section className="section" id="services">

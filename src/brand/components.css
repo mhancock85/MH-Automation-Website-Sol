@@ -62,6 +62,10 @@ h1, h2, h3, p { margin: 0; }
 .hero h1 { max-width: 15ch; font: var(--text-hero-title); font-size: var(--hero-size); letter-spacing: -.03em; text-wrap: balance; }
 .hero__lead { max-width: 56ch; margin: 24px 0 0; font: var(--text-lead); color: var(--mh-ink-soft); }
 .hero__byline { margin-top: 24px; max-width: 56ch; color: var(--mh-ink-soft); }
+/* Opening screen with artwork down the right edge. On phones it becomes a band under the text.
+   On a real page set --hero-min to the screen height less the menu, so the next section starts below the fold. */
+.hero--art { position: relative; max-width: none; min-height: var(--hero-min, 640px); display: flex; flex-direction: column; justify-content: center; padding: var(--space-5) calc(42% + 48px) var(--space-5) max(32px, calc(50% - 568px)); }
+.hero__art { position: absolute; top: 0; right: 0; width: 42%; height: 100%; }
 .hero__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; margin-top: 32px; }
 
 /* Listing paper: grey and white stripes, plain edges */
@@ -222,6 +226,8 @@ h1, h2, h3, p { margin: 0; }
 :root .ledger :is(th, td), :root :is(.figure, .figure-total, .figure-display, .figure-ruled, .metrics dd, .figure-row dd) { font-variant-numeric: tabular-nums lining-nums; }
 
 @media (max-width: 800px) {
+  .hero.hero--art { justify-content: flex-start; padding: var(--space-5) 20px 0; }
+  .hero__art { position: static; flex: 1 0 150px; width: calc(100% + 40px); height: 150px; margin: var(--space-4) -20px 0; }
   :root { --hero-size: var(--size-hero-phone); --section-size: var(--size-section-phone); }
   .nav-wrap { padding: 10px 20px; flex-wrap: wrap; gap: 6px 12px; }
   .nav-links { width: 100%; gap: 0 20px; flex-wrap: wrap; }
