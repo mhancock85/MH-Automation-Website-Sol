@@ -70,7 +70,7 @@ function Tick({ label }: { label: string }) {
 
 function InvoiceChecks() {
   return (
-    <div className="hero__fig">
+    <div className="checks">
       <div className="table-scroll">
         <div className="table-scroll__view" role="region" aria-label="Invoice checks table" tabIndex={0}>
           <table className="ledger">
@@ -151,7 +151,6 @@ function App() {
           <p className="hero__byline">
             You will speak to Mark Hancock, a chartered management accountant (ACMA, CGMA).
           </p>
-          <InvoiceChecks />
         </section>
 
         <section className="section" id="services">
@@ -170,6 +169,15 @@ function App() {
               </article>
             ))}
           </div>
+        </section>
+
+        {/* Kept below the services on purpose: Mark does not want the table on the opening screen. */}
+        <section className="section">
+          <div className="section-heading">
+            <h2>What a check looks like</h2>
+            <p>The system matches what it can. Anything that does not agree goes to a person.</p>
+          </div>
+          <InvoiceChecks />
         </section>
 
         <section className="section" id="process">
