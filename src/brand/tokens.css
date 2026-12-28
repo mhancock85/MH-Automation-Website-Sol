@@ -28,7 +28,7 @@
   --size-section-phone: 32px; /* section-title at 800px and below. */
   --rule-fine: 1px; /* Between rows, and above a total. */
   --rule-heavy: 2px; /* Above a list or under column headings. */
-  --rule-double: 4px; /* Under a total or a finished statement, with border-style double. Never thinner than 3px, or the two lines merge. */
+  --rule-double: 3px; /* Under a total or a finished statement, with border-style double. Keep 3px: Safari closes the gap at 4px on standard screens, and thinner lines merge. */
   --font-display: "Syne", Arial, sans-serif;
   --font-body: "Archivo", Arial, sans-serif;
   --text-hero-title: 600 68px/1.02 var(--font-display); /* One per page, one colour, left aligned. size-hero-phone (42px) at 800px and below. */

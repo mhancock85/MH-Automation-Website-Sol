@@ -39,7 +39,8 @@ h1, h2, h3, p { margin: 0; }
 .on-ink .button:hover { background: var(--mh-white); color: var(--mh-ink); }
 .on-ink .button--primary { background: var(--mh-aqua); border-color: var(--mh-aqua); color: var(--mh-ink); }
 .button:disabled { background: var(--mh-paper-deep); border-color: var(--mh-line); color: var(--mh-ink-soft); cursor: not-allowed; }
-.text-link { font: var(--text-button-label); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+/* The padding makes it 45px tall to tap. The matching negative margin keeps the layout where it was. */
+.text-link { display: inline-block; margin-block: -13px; padding-block: 13px; font: var(--text-button-label); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 5px; }
 .text-link:hover { text-decoration-thickness: 3px; }
 
 /* Navigation */
@@ -182,7 +183,7 @@ h1, h2, h3, p { margin: 0; }
 .process-step__output span { display: block; font-weight: 400; color: var(--mh-ink-soft); }
 
 /* Proof: before, now, how it was checked */
-.proof { margin: 0; border-top: 2px solid var(--mh-ink); border-bottom: 4px double var(--mh-ink); }
+.proof { margin: 0; border-top: 2px solid var(--mh-ink); border-bottom: var(--rule-double) double var(--mh-ink); }
 .proof > div { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 4px 24px; padding: 20px 12px; }
 .proof > div:nth-child(odd) { background: var(--mh-bar); }
 .proof dt { font: var(--text-label); padding-top: 3px; }
