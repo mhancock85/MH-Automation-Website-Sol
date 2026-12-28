@@ -19,7 +19,7 @@ const services = [
   {
     title: "Fix the work taking too long",
     copy: "When a quote is approved, the customer, address and price carry over to the invoice. Nobody types them twice.",
-    result: "Typed once, used everywhere",
+    result: "Quote details entered once",
   },
   {
     title: "Build tools your business can use",
@@ -48,7 +48,7 @@ const steps = [
 
 const promises = [
   "Controls and human review built in",
-  "Works with your existing tools",
+  "Built around the tools you already use",
   "Clear, accountable delivery",
 ];
 

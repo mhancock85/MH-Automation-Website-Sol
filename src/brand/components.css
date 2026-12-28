@@ -23,7 +23,7 @@ h1, h2, h3, p { margin: 0; }
 /* The pen tick: matched, checked or completed. Status only, never decoration. */
 .tick { width: 20px; height: 20px; flex: none; fill: none; stroke: var(--mh-aqua-ink); stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
 
-/* Wordmark. Set font-size on .brand-mark, never below 20px; everything else follows it.
+/* Wordmark. Set font-size on .brand-mark, never below 23px on a live page; everything else follows it.
    The rules start and stop with the letters, not with the text box. */
 .brand-mark { display: inline-flex; align-items: baseline; gap: .12em; padding-bottom: .22em; font-family: var(--font-display); font-size: 23px; font-weight: 500; letter-spacing: -.05em; line-height: 1; white-space: nowrap; color: var(--mh-ink); }
 .brand-mark__monogram { position: relative; color: var(--mh-aqua-ink); font-size: 1.087em; font-weight: 700; line-height: .88; }
@@ -132,6 +132,9 @@ h1, h2, h3, p { margin: 0; }
 .sheet h2, .sheet h3 { font-family: var(--font-display); font-weight: 600; letter-spacing: -.035em; }
 .sheet > .listing-art { position: absolute; left: 0; bottom: 0; }
 .sheet .sheet__body { position: absolute; inset: 0; }
+/* "Example figures in GBP". It goes on the slide or image itself, because either can be shared on its own. */
+.sheet--slide .fig-note { margin-top: 1.2cqw; font-size: 2cqw; }
+.sheet--post .fig-note { margin-top: 3cqw; font-size: 3.4cqw; }
 .sheet .figure-ruled { font: 700 18cqw/1 var(--font-body); letter-spacing: -.045em; }
 .sheet--card { aspect-ratio: 85 / 55; }
 .sheet--card .sheet__body { padding: 7cqw; }
