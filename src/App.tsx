@@ -13,7 +13,7 @@ const invoices = [
 const services = [
   {
     title: "Remove repetitive finance work",
-    copy: "The card statement someone types into a journal. The board pack built by copying charts. The bank rec checked line by line. Your team still decides on anything that does not match.",
+    copy: "Typing the card statement into a journal, copying charts into the board pack, checking the bank rec line by line: we automate jobs like these. Your team still decides on anything that does not match.",
     result: "Totals checked before you see them",
   },
   {
@@ -30,18 +30,18 @@ const services = [
 
 const steps = [
   {
-    title: "Find the friction",
-    copy: "We map where time, money and useful information are getting stuck in the way you work today.",
-    output: "Opportunity map",
+    title: "Find the slow jobs",
+    copy: "We look at how you work today and list where time, money and information get stuck.",
+    output: "A list of jobs worth automating",
   },
   {
     title: "Build the system",
-    copy: "We design and implement the automation around the tools your team already uses.",
+    copy: "We build the automation around the tools your team already uses.",
     output: "Working automation",
   },
   {
-    title: "Prove and improve",
-    copy: "We test the real workflow, train your team and refine it until the outcome is reliable.",
+    title: "Test it and train your team",
+    copy: "We test it on your real work, show your team how to use it and fix what comes up until it is reliable.",
     output: "Trained team",
   },
 ];
@@ -49,7 +49,7 @@ const steps = [
 const promises = [
   "Controls and human review built in",
   "Built around the tools you already use",
-  "Clear, accountable delivery",
+  "Mark is accountable for the work",
 ];
 
 function BrandMark({ light = false }: { light?: boolean }) {
@@ -126,22 +126,25 @@ function App() {
   return (
     <>
       <a className="skip-link" href="#main">Skip to main content</a>
-      <header className="nav-wrap" id="top">
+      {/* No id="top" here: the bar is always on screen, so a link to it would not scroll. "#top" alone goes to the top of the page. */}
+      <header className="nav-wrap">
         <a href="#top" className="nav-brand" aria-label="mh automation home"><BrandMark /></a>
+        {/* Two buttons so the Tab order matches what is seen: beside the logo on phones, after the links on wider screens. */}
+        <button className="button button--primary nav-action-phone" type="button" onClick={openForm}>Free review</button>
         <nav className="nav-links" aria-label="Main">
           <a href="#services">What we automate</a>
           <a href="#process">How it works</a>
           <a href="#about">About</a>
         </nav>
-        <button className="button nav-action" type="button" onClick={openForm}>Book a free review</button>
+        <button className="button button--primary nav-action" type="button" onClick={openForm}>Book a free review</button>
       </header>
 
       <main id="main" tabIndex={-1}>
         <section className="hero hero--art">
           <h1>Close the month without the copy and paste.</h1>
           <p className="hero__lead">
-            Reporting, reconciliations and data processing, automated with checks you can see. The system does the
-            copying. Your team makes the decisions.
+            Reporting, reconciliations and data processing, automated with checks you can see. The decisions stay
+            with your team.
           </p>
           <div className="hero__actions">
             <button className="button button--primary" type="button" onClick={openForm}>
@@ -158,7 +161,7 @@ function App() {
         <section className="section" id="services">
           <div className="section-heading">
             <h2>What we take off your desk</h2>
-            <p>Finance first. Then the admin that slows everyone else down.</p>
+            <p>We start with finance, then move on to the admin that slows everyone else down.</p>
           </div>
           <div className="service-list">
             {services.map((service, index) => (
@@ -185,7 +188,7 @@ function App() {
         <section className="section" id="process">
           <div className="section-heading">
             <h2>How it works</h2>
-            <p>You will know what we are building, why it matters and how success will be measured.</p>
+            <p>You will know what we are building, why, and how we will measure whether it worked.</p>
           </div>
           <ol className="process-list" role="list">
             {steps.map((step, index) => (
@@ -208,8 +211,8 @@ function App() {
               Mark Hancock is a chartered management accountant who builds finance systems and automation.
             </p>
             <p>
-              Every job starts with the commercial goal, the way the work is really done and the controls that matter.
-              The result is something your team can understand, check and use.
+              Every job starts with what you want to achieve, how the work is done now and which checks have to stay.
+              Your team will understand what we build and be able to check it themselves.
             </p>
             <ul className="points" role="list">
               {promises.map((promise) => <li key={promise}>{promise}</li>)}
@@ -223,8 +226,8 @@ function App() {
             <div className="section-heading">
               <h2>Bring me the job everyone avoids</h2>
               <p>
-                In a free review we look at one job, work out what is realistic to automate and agree a clear next
-                step. No hard sell.
+                In a free review we look at one job, work out what is realistic to automate and agree the next step.
+                I will not give you a hard sell.
               </p>
             </div>
             <button className="button button--primary" type="button" onClick={openForm}>
@@ -237,7 +240,7 @@ function App() {
 
       <footer className="site-footer">
         <BrandMark light />
-        <p>Controlled finance automation and practical digital systems for growing businesses.</p>
+        <p>Finance automation and admin tools for growing businesses, with the checks built in.</p>
         <div>
           <a href="#top">Back to top</a>
           <span>Grow the business. Lose the busywork.</span>

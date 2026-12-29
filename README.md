@@ -4,8 +4,10 @@ A production landing page for MH Automation, an independent automation
 consultancy serving growing finance teams and smaller businesses.
 
 The site uses the Combined identity from `brand/mh-automation-design-system/`:
-the double-rule wordmark, Syne and Archivo, and a worked reconciliation as the
-main picture. Nothing moves by itself.
+the double-rule wordmark, Syne and Archivo, and listing-paper artwork on the
+opening screen. The example invoice checks sit below the services. The menu bar
+stays on screen, with a turquoise button at Mark's request. Nothing moves by
+itself.
 
 ## Brand files
 
